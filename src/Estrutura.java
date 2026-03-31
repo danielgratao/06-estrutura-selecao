@@ -11,6 +11,7 @@ public class Estrutura {
 
         System.out.print("Agora insira a segunda nota --> ");
         nota2 = entrada.nextDouble();
+
         System.out.println(">>>>>>>>>>>>>>>>>>>>>>>>>>>>>");
 
         media = (nota1 + nota2) / 2;
